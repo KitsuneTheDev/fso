@@ -1,6 +1,6 @@
 import { useState } from "react";
 import Button from "./Button";
-import Stat from "./Stat";
+import Statistics from "./Statistics";
 
 function App() {
 
@@ -37,19 +37,7 @@ function App() {
             <Button onClick={handleBadClick} text={'Bad'} />
         </div>
       </div>
-      <div className="statistics-container">
-        <div className="statistics-header">
-          <h2>Statistics</h2>
-        </div>
-        <div className="statistics-body">
-            <Stat label={'Good'} data={good} />
-            <Stat label={'Neutral'} data={neutral} />
-            <Stat label={'Bad'} data={bad} />
-            <Stat label={'All'} data={all} />
-            <Stat label={'Average'} data={average} />
-            <Stat label={'Positive'} data={positive} detail={'%'} />
-        </div>
-      </div>
+      <Statistics good={good} bad={bad} neutral={neutral} all={all} average={average} positive={positive} />
     </main>
   );
 }
