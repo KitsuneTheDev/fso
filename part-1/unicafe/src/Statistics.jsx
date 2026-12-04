@@ -14,6 +14,12 @@ export default function Statistics({
             <div className="statistics-header">
                 <h2>Statistics</h2>
             </div>
+            {all === 0 
+            ?
+            <div className="no-stat-body">
+                <p>No feedback given</p>
+            </div>
+            : 
             <div className="statistics-body">
                 <Stat label={'Good'} data={good} />
                 <Stat label={'Neutral'} data={neutral} />
@@ -22,6 +28,7 @@ export default function Statistics({
                 <Stat label={'Average'} data={average} />
                 <Stat label={'Positive'} data={positive} detail={'%'} />
             </div>
+            }
         </div>
     );
 }
