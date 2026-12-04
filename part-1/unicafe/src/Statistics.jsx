@@ -23,24 +23,12 @@ export default function Statistics({
             <div className="statistics-body">
                 <table>
                     <tbody>
-                        <tr>
-                            <Stat label={'Good'} data={good} />
-                        </tr>
-                        <tr>
-                            <Stat label={'Neutral'} data={neutral} />
-                        </tr>
-                        <tr>
-                            <Stat label={'Bad'} data={bad} />
-                        </tr>
-                        <tr>
-                            <Stat label={'All'} data={all} />
-                        </tr>
-                        <tr>
-                            <Stat label={'Average'} data={average} />
-                        </tr>
-                        <tr>
-                            <Stat label={'Positive'} data={positive} detail={'%'} />
-                        </tr>
+                        <Stat label={'Good'} data={good} />
+                        <Stat label={'Neutral'} data={neutral} />
+                        <Stat label={'Bad'} data={bad} />
+                        <Stat label={'All'} data={all} />
+                        <Stat label={'Average'} data={average} />
+                        <Stat label={'Positive'} data={positive} detail={'%'} />
                     </tbody>
                 </table>
             </div>
