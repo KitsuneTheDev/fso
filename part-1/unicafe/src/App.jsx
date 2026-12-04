@@ -20,6 +20,11 @@ function App() {
     setBad(prev => prev + 1);
   }
 
+  const all = good + bad + neutral;
+  const average = (good - bad) / all || 0;
+  console.log(average);
+  const positive = (good / all) * 100 || 0;
+
   return (
     <main>
       <div className="feedback-container">
@@ -40,6 +45,9 @@ function App() {
             <Stat label={'Good'} data={good} />
             <Stat label={'Neutral'} data={neutral} />
             <Stat label={'Bad'} data={bad} />
+            <Stat label={'All'} data={all} />
+            <Stat label={'Average'} data={average} />
+            <Stat label={'Positive'} data={positive} detail={'%'} />
         </div>
       </div>
     </main>
